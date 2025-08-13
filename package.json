@@ -1,0 +1,26 @@
+{
+  "name": "tasks-dashboard",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "firebase": "^9.23.0",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^10.17.0",
+    "lucide-react": "^0.285.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^3.1.0",
+    "tailwindcss": "^3.3.5",
+    "postcss": "^8.4.21",
+    "autoprefixer": "^10.4.13",
+    "vite": "^4.4.9"
+  }
+}
